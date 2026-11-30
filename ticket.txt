@@ -1,3 +1,8 @@
+
 Bus Reservation System
+Passenger : Aryan
 Route: Jaipur to Delhi 
-Ticket status: Available
+Available route : Jaipur to Ghaziabad
+Ticket Status: Booked
+
+
